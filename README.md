@@ -143,6 +143,8 @@ If you want to study real tools instead of just papers, these are useful startin
   One of the most important open-source references for end-to-end agentic software development workflows.
 - [Aider](https://github.com/Aider-AI/aider)
   A practical terminal-first tool that is especially helpful for studying human-in-the-loop agent workflows.
+- [ProPR](https://github.com/integry/propr)
+  A self-hosted reference for issue-to-PR workflows that run coding agents in parallel, with a Docker container and Git worktree per task.
 - [SWE-bench](https://github.com/SWE-bench/SWE-bench)
   The official benchmark repository, useful for understanding task construction and evaluation mechanics directly.
 
